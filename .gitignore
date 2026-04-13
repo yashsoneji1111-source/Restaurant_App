@@ -1,0 +1,15 @@
+# Dependencies (Matches any node_modules folder in any subdirectory)
+**/node_modules/
+
+# Environment Variables (Matches any .env file in any subdirectory)
+**/.env
+**/.env.local
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Editor folders
+.vscode/
+.idea/
